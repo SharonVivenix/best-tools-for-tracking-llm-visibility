@@ -198,7 +198,7 @@ Teams with writers and a PR function get the most from a clean `report` tool. Te
 
 Each entry describes the entry plan only. Review scores are not included.
 
-**AIclicks.** [AIclicks](https://aiclicks.io/pricing) Starter is $59 a month for 30 prompts on 3 engines, refreshed daily on every plan. Its agents cover article publishing, Reddit workflows, directory updates and outreach targets taken from the domains AI engines cite, and a Google Analytics integration ties visibility to AI referral sessions. Limits to note are three engines on Starter and a three day trial, which is short for a daily metric.
+**AIclicks.** [AIclicks](https://aiclicks.io/pricing) Starter is $59 a month for 30 prompts on 3 engines, refreshed daily on every plan. Its agents cover article publishing, Reddit workflows, directory updates and outreach targets taken from the domains AI engines cite, and a [Google Analytics integration](https://aiclicks.io/features/ai-web-analytics) ties visibility to AI referral sessions. Limits to note are three engines on Starter and a three day trial, which is short for a daily metric.
 
 **Qwairy.** €79 a month on its pricing page, with 2,500 credits, unlimited prompts and eleven engines. Credits are spent on both monitoring and content, which makes budgeting harder than a flat prompt cap.
 
