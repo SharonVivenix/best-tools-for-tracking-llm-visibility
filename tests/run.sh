@@ -19,6 +19,12 @@ expect "first row is the cheapest" "Allmond" "$(./pick.sh | sed -n 2p | awk '{pr
 ./pick.sh --sort nonsense >/dev/null 2>&1; expect "bad sort exits 2" "2" "$?"
 ./render.sh --check >/dev/null 2>&1; expect "README tables match tools.csv" "0" "$?"
 
+sh validate.sh >/dev/null 2>&1; expect "schema validation passes" "0" "$?"
+expect "json output has one object per match" "4" "$(./pick.sh --refresh daily --max-price 100 --format json | grep -c "id")"
+expect "empty json is []" "[]" "$(./pick.sh --collection api --format json)"
+expect "csv header" "id,price,currency,engines,collection,refresh,action" "$(./pick.sh --format csv | head -1)"
+./pick.sh --format xml >/dev/null 2>&1; expect "bad format exits 2" "2" "$?"
+
 rows=$(awk 'END{print NR-1}' tools.csv)
 bad=$(awk -F, 'NR>1 && NF != 14 {print NR}' tools.csv | wc -l | tr -d ' ')
 expect "every csv row has 14 fields" "0" "$bad"

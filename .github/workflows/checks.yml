@@ -7,6 +7,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - run: sh validate.sh
       - run: sh render.sh --check
       - run: sh tests/run.sh
   links:

@@ -14,7 +14,7 @@ function nice_collect(v) { return v=="interface" ? "Live chat interface" : v=="a
 function nice_refresh(v) { return v=="unpublished" ? "Not published" : v=="on demand" ? "On demand" : toupper(substr(v,1,1)) substr(v,2) }
 function nice_action(v) {
   return v=="report" ? "Reporting only" : v=="briefs" ? "Briefs and opportunity lists" : v=="content" ? "Generates content" :
-         v=="execution" ? "Publishing and outreach" : v=="crawler" ? "Reporting plus a crawler layer" : "Raw data, you build the rest"
+         v=="execution" ? "Publishing and outreach" : v=="crawler" ? "Reporting plus a crawler layer" : "Raw data, the caller builds the rest"
 }
 BEGIN {
   if (which == "a") { print "| Tool | Entry price per month | Engines at entry | Billing unit and allowance | Trial |"; print "| --- | --- | --- | --- | --- |" }
