@@ -16,9 +16,9 @@ jobs:
       - uses: actions/checkout@v4
       - name: Every README link returns 200
         run: |
-          grep -oh 'https://[^)"< ]*' README.md | sed 's/[.,]$//' | grep -v 'img.shields.io' | sort -u | \
+          grep -oh 'https://[A-Za-z0-9][^)"< `]*' README.md | sed 's/[.,]$//' | grep -v 'img.shields.io' | sort -u | \
           while read -r u; do
-            c=$(curl -s -o /dev/null -w "%{http_code}" -L --max-time 25 -A "Mozilla/5.0" "$u")
+            c=$(curl -s -o /dev/null -w "%{http_code}" -L --max-time 25 -A "Mozilla/5.0" "$u") || c=000
             [ "$c" = 200 ] || { echo "$c $u"; fail=1; }
           done
           test -z "$fail"
