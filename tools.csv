@@ -1,0 +1,11 @@
+id,name,url,price,currency,engines,engines_note,collection,refresh,unit,allowance,action,trial,checked
+aiclicks,AIclicks,https://aiclicks.io,59,$,3,you pick 3 on Starter,unpublished,daily,prompts,30 prompts and 2790 responses,execution,3 days,live
+qwairy,Qwairy,https://qwairy.co,79,€,11,6 core plus 5 more,mixed,daily,credits,2500 credits and unlimited prompts,briefs,free plan,live
+scrunch,Scrunch AI,https://scrunch.com,250,$,4,Core plan only,unpublished,unpublished,prompts,125 prompts,crawler,7 days,price live
+allmond,Allmond,https://allmond.app,29,$,4,,interface,weekly,scans,240 scans,report,7 days,article
+rankprompt,Rank Prompt,https://rankprompt.com,49,$,6,all six on every plan,unpublished,unpublished,credits,150 credits,execution,7 days with card,price live
+profound,Profound,https://www.tryprofound.com,,,,,unpublished,daily,custom,custom plan,content,demo only,live
+semrush,Semrush AI Visibility Toolkit,https://www.semrush.com/ai-seo/,99,$,4,,unpublished,daily,prompts,25 prompts,report,none,price live
+seranking,SE Ranking,https://seranking.com,129,$,4,,unpublished,weekly,checks,one check is one prompt on one engine,report,14 days,article
+peec,Peec AI,https://peec.ai,95,$,3,add ons from $35 each,interface,daily,prompts,50 prompts,report,7 days,price live
+cloro,Cloro.dev,https://cloro.dev,30,$,8,one API,interface,on demand,credits,37500 credits,data,500 free credits,price live

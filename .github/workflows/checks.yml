@@ -1,0 +1,23 @@
+name: checks
+on:
+  push:
+  pull_request:
+jobs:
+  tables-and-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sh render.sh --check
+      - run: sh tests/run.sh
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Every README link returns 200
+        run: |
+          grep -oh 'https://[^)"< ]*' README.md | sed 's/[.,]$//' | grep -v 'img.shields.io' | sort -u | \
+          while read -r u; do
+            c=$(curl -s -o /dev/null -w "%{http_code}" -L --max-time 25 -A "Mozilla/5.0" "$u")
+            [ "$c" = 200 ] || { echo "$c $u"; fail=1; }
+          done
+          test -z "$fail"
